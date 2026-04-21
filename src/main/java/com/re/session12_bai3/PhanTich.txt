@@ -1,0 +1,5 @@
+Việc đưa các thông số như tên bệnh viện, hotline, địa chỉ IP vào application.properties thay vì viết cứng trong code có nhiều lợi ích:
+Dễ bảo trì: Khi thông tin thay đổi (ví dụ bệnh viện đổi tên hoặc hotline), chỉ cần sửa trong file cấu hình, không phải tìm và sửa ở nhiều file Java.
+Tách biệt logic và cấu hình: Code Java tập trung vào xử lý nghiệp vụ, còn thông số cấu hình nằm riêng, giúp dự án rõ ràng hơn.
+Triển khai linh hoạt: Có thể dùng các file cấu hình khác nhau cho môi trường dev, test, production mà không cần sửa code.
+Giảm rủi ro lỗi: Tránh việc bỏ sót khi sửa thông tin hard-code ở nhiều nơi.
